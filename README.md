@@ -1,10 +1,16 @@
 # atlas-082-spectral-forge
 
-Modular frequency-domain multi-FX (dynamics, blur, freeze, smear)
+**Bin furnace** · Blur and transform a spectrum in stages.
+
+![Atlas 082 Bin furnace CLAP editor with Blur, Freeze, Smear and Pump controls](docs/screenshot.png)
+
+[More in Spectrum and repair](https://github.com/offlineartisan/gedk-atlas#spectrum-and-repair) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [Taikakim/spectral-forge](https://github.com/Taikakim/spectral-forge) (CC0-1.0) as a real-time stereo CLAP plugin (Sampler / MIDI / Utility) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Modular frequency-domain multi-FX (dynamics, blur, freeze, smear)
 
 ## Download (Linux & macOS CLAP)
 
